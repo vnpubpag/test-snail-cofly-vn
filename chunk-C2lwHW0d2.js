@@ -1,0 +1,1 @@
+import{In as ln,Rn as m$1,pt as TT}from"./chunk-DBAkRSRi.js";import{o as ue,s as x,x as T}from"./main-FVTYA7R6.js";var m=/^\/(staff|admin)\/tickets\/\d+/;function d(){let t=m$1(ue),c=T(t.events.pipe(ln(f=>f instanceof x)));return TT(()=>(c(),m.test(t.url)))}export{d as t};
